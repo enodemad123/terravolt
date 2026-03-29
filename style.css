@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #020617;
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #22c55e;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 50px;
+  gap: 40px;
+}
+
+.hero img {
+  width: 400px;
+  border-radius: 20px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #22c55e;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 40px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* CARDS */
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* PAGE */
+.page {
+  padding: 120px 40px 40px;
+  text-align: center;
+}
+
+.big-img {
+  width: 80%;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+/* CHART */
+.chart-container {
+  margin-top: 40px;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px;
+  background: linear-gradient(135deg, #020617, #1e293b);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}

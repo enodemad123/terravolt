@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulation</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2 class="logo">⚡ TerraVolt</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="simulation.html">Simulation</a></li>
+  </ul>
+
+  <button onclick="toggleTheme()">🌙</button>
+</nav>
+
+<section class="page">
+
+  <h1>Energy Simulation</h1>
+
+  <div class="card">
+    <button onclick="addStep()">👣 Take a Step</button>
+    <p>Steps: <span id="steps">0</span></p>
+    <p>Energy: <span id="energy">0</span></p>
+  </div>
+
+  <div class="card">
+    <button onclick="useEnergy('light')">💡 Light</button>
+    <button onclick="useEnergy('phone')">📱 Phone</button>
+    <button onclick="useEnergy('screen')">🖥 Screen</button>
+    <p id="status"></p>
+  </div>
+
+  <!-- CHART -->
+  <div class="chart-container">
+    <canvas id="chart"></canvas>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 TerraVolt Pro</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
